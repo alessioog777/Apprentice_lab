@@ -1,0 +1,14 @@
+Datenmodell:
+-Education_report
+-Gesprächprotokolle
+-LOB
+-Lernjournal
+
+mit schulnetz verbinden, nope
+
+wie die verschiedene Seiten?
+
+Präsentation:
+Architektur
+Kosten
+Plan

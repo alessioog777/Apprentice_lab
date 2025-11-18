@@ -1,0 +1,25 @@
+versetzungsplan von agust bis august
+bei lehrabschluss zip mit allen daten
+-Rollebased access
+bildungs
+
+Noten:
+date
+modul
+pro fach
+
+praxisausbildner:
+
+
+active directory: datendate
+nur die im team
+
+users wenn leaven drinnen behalten
+
+sachen holen von ad also alles auch in db
+
+täglicher shell job, wenn lehrling draussen deactivaten
+
+was wenn lehrling zum praxisausbildner?
+
+auch suchen die tabellen

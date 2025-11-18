@@ -1,0 +1,15 @@
+[Frontend (React)]
+        ↓ REST
+[API Gateway / Reverse Proxy (z. B. Nginx)]
+        ↓
+[Backend – ASP.NET Core (modular aufgebaut)]
+   ├── Auth Service (JWT, Rollen, Identity)
+   ├── Lernende Service (Dossier, Stammdaten)
+   ├── Versetzungsplanung Service
+   ├── Bildungsberichte Service
+   ├── LOB Service
+   ├── Lernjournal Service
+   └── Notification Service (E-Mail, Reminder)
+
+[Database Layer]
+   └──PostgreSQL

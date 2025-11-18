@@ -1,0 +1,455 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <help_text/>
+  <zoom_level>8</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>440</x>
+      <y>792</y>
+      <w>168</w>
+      <h>88</h>
+    </coordinates>
+    <panel_attributes>Grade
+--
+&lt;&lt;PK&gt;&gt; id: int
+grade: numeric(2,1)
+date: date
+&lt;&lt;FK&gt;&gt; Subject
+&lt;&lt;FK&gt;&gt; Apprentice</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>440</x>
+      <y>448</y>
+      <w>168</w>
+      <h>88</h>
+    </coordinates>
+    <panel_attributes>School_day
+--
+&lt;&lt;PK&gt;&gt; id: int
+type: enum
+day: enum
+duration: enum
+&lt;&lt;FK&gt;&gt; Apprenticeship_year</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>744</x>
+      <y>880</y>
+      <w>168</w>
+      <h>104</h>
+    </coordinates>
+    <panel_attributes>Team_assignments
+--
+&lt;&lt;PK&gt;&gt; id: int
+start: date
+end: date
+learning_goals: Text
+&lt;&lt;FK&gt;&gt; Apprentice
+&lt;&lt;FK&gt;&gt; Team</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>728</x>
+      <y>488</y>
+      <w>168</w>
+      <h>104</h>
+    </coordinates>
+    <panel_attributes>User
+--
+&lt;&lt;PK&gt;&gt; id: int
+ad_Id: UUID
+is_active: bool
+first_name: str
+last_name: str
+&lt;&lt;FK&gt;&gt; Role</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1248</x>
+      <y>296</y>
+      <w>168</w>
+      <h>80</h>
+    </coordinates>
+    <panel_attributes>Permission
+--
+&lt;&lt;PK&gt;&gt; id: int
+entity: str
+write: bool
+description: str</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>728</x>
+      <y>304</y>
+      <w>168</w>
+      <h>48</h>
+    </coordinates>
+    <panel_attributes>Role
+--
+&lt;&lt;PK&gt;&gt; id: int
+name: str</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1000</x>
+      <y>288</y>
+      <w>168</w>
+      <h>80</h>
+    </coordinates>
+    <panel_attributes>Role2Permission
+--
+&lt;&lt;PK&gt;&gt; id: int
+&lt;&lt;FK&gt;&gt; Role
+&lt;&lt;FK&gt;&gt; Permission</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>440</x>
+      <y>992</y>
+      <w>168</w>
+      <h>64</h>
+    </coordinates>
+    <panel_attributes>Subject
+--
+&lt;&lt;PK&gt;&gt; id: int
+name: str
+school: enum</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>728</x>
+      <y>680</y>
+      <w>168</w>
+      <h>128</h>
+    </coordinates>
+    <panel_attributes>Apprentice
+--
+&lt;&lt;PK&gt;&gt; id: int
+apprenticeship_start: date
+apprenticeship_end: date
+birth_date: date
+HasUnexcusedAbsences: bool
+apprenticeship_status: enum
+&lt;&lt;FK&gt;&gt; Vocational_trainer
+&lt;&lt;FK&gt;&gt; User</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>440</x>
+      <y>632</y>
+      <w>168</w>
+      <h>64</h>
+    </coordinates>
+    <panel_attributes>Apprenticeship_year
+--
+&lt;&lt;PK&gt;&gt; id: int
+year: int
+&lt;&lt;FK&gt;&gt; Apprentice</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1256</x>
+      <y>888</y>
+      <w>168</w>
+      <h>72</h>
+    </coordinates>
+    <panel_attributes>Team
+--
+&lt;&lt;PK&gt;&gt; id: int
+name: str
+location: enum
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1248</x>
+      <y>720</y>
+      <w>168</w>
+      <h>80</h>
+    </coordinates>
+    <panel_attributes>Trainer
+--
+&lt;&lt;PK&gt;&gt; id: int
+first_name: str
+last_name: str
+&lt;&lt;FK&gt;&gt; Team</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1240</x>
+      <y>504</y>
+      <w>168</w>
+      <h>64</h>
+    </coordinates>
+    <panel_attributes>Pratical_trainer
+--
+&lt;&lt;PK&gt;&gt; id: int
+&lt;&lt;FK&gt;&gt; Team
+&lt;&lt;FK&gt;&gt; User</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1016</x>
+      <y>728</y>
+      <w>168</w>
+      <h>64</h>
+    </coordinates>
+    <panel_attributes>Vocational_trainer
+--
+&lt;&lt;PK&gt;&gt; id: int
+&lt;&lt;FK&gt;&gt; Trainer
+&lt;&lt;FK&gt;&gt; User</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1504</x>
+      <y>384</y>
+      <w>168</w>
+      <h>80</h>
+    </coordinates>
+    <panel_attributes>Education_report
+--
+&lt;&lt;PK&gt;&gt; id: int
+submitted: timestamp
+&lt;&lt;FK&gt;&gt; Apprentice</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>600</x>
+      <y>648</y>
+      <w>144</w>
+      <h>104</h>
+    </coordinates>
+    <panel_attributes>lt=-
+m1=1..2
+m2=1</panel_attributes>
+    <additional_attributes>10.0;10.0;160.0;110.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>800</x>
+      <y>584</y>
+      <w>40</w>
+      <h>112</h>
+    </coordinates>
+    <panel_attributes>lt=-
+m1=1
+m2=0..1</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;120.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>888</x>
+      <y>536</y>
+      <w>368</w>
+      <h>32</h>
+    </coordinates>
+    <panel_attributes>lt=-
+m1=1
+m2=0..1</panel_attributes>
+    <additional_attributes>10.0;10.0;440.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>888</x>
+      <y>568</y>
+      <w>152</w>
+      <h>176</h>
+    </coordinates>
+    <panel_attributes>lt=-
+m1=1
+m2=0..1</panel_attributes>
+    <additional_attributes>10.0;10.0;160.0;200.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1176</x>
+      <y>752</y>
+      <w>88</w>
+      <h>32</h>
+    </coordinates>
+    <panel_attributes>lt=-
+m1=1
+m2=*</panel_attributes>
+    <additional_attributes>90.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1320</x>
+      <y>560</y>
+      <w>32</w>
+      <h>176</h>
+    </coordinates>
+    <panel_attributes>lt=-
+m1=1
+m2=*</panel_attributes>
+    <additional_attributes>10.0;200.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1320</x>
+      <y>792</y>
+      <w>32</w>
+      <h>112</h>
+    </coordinates>
+    <panel_attributes>lt=-
+m1=1
+m2=*</panel_attributes>
+    <additional_attributes>10.0;120.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>888</x>
+      <y>760</y>
+      <w>144</w>
+      <h>32</h>
+    </coordinates>
+    <panel_attributes>lt=-
+m1=1
+m2=*</panel_attributes>
+    <additional_attributes>160.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>808</x>
+      <y>800</y>
+      <w>32</w>
+      <h>96</h>
+    </coordinates>
+    <panel_attributes>lt=-
+m1=1
+m2=*</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;100.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>904</x>
+      <y>928</y>
+      <w>368</w>
+      <h>32</h>
+    </coordinates>
+    <panel_attributes>lt=-
+m1=*
+m2=1</panel_attributes>
+    <additional_attributes>10.0;10.0;440.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>600</x>
+      <y>776</y>
+      <w>144</w>
+      <h>72</h>
+    </coordinates>
+    <panel_attributes>lt=-
+m1=1
+m2=*</panel_attributes>
+    <additional_attributes>160.0;10.0;10.0;70.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>512</x>
+      <y>872</y>
+      <w>32</w>
+      <h>136</h>
+    </coordinates>
+    <panel_attributes>lt=-
+m1=1
+m2=*</panel_attributes>
+    <additional_attributes>10.0;150.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>520</x>
+      <y>528</y>
+      <w>40</w>
+      <h>120</h>
+    </coordinates>
+    <panel_attributes>lt=-
+m1=1
+m2=0..1</panel_attributes>
+    <additional_attributes>10.0;130.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>800</x>
+      <y>344</y>
+      <w>32</w>
+      <h>160</h>
+    </coordinates>
+    <panel_attributes>lt=-
+m1=1
+m2=*</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;180.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>888</x>
+      <y>328</y>
+      <w>128</w>
+      <h>32</h>
+    </coordinates>
+    <panel_attributes>lt=-
+m1=1
+m2=*</panel_attributes>
+    <additional_attributes>10.0;10.0;140.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1160</x>
+      <y>320</y>
+      <w>104</w>
+      <h>32</h>
+    </coordinates>
+    <panel_attributes>lt=-
+m1=1
+m2=*</panel_attributes>
+    <additional_attributes>110.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+</diagram>
